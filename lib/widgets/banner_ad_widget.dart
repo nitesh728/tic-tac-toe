@@ -30,7 +30,7 @@ class _BannerAdWidgetState extends State<BannerAdWidget> {
     if (!mounted || size == null) return;
 
     final ad = BannerAd(
-      adUnitId: 'ca-app-pub-3940256099942544/9214589741',
+      adUnitId: 'ca-app-pub-4619081499678754/4456202326',
       size: size,
       request: const AdRequest(),
       listener: BannerAdListener(

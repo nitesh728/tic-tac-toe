@@ -4,10 +4,17 @@ import 'theme/app_theme.dart';
 import 'screens/home_screen.dart';
 import 'package:google_mobile_ads/google_mobile_ads.dart';
 
-void main() {
+Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
 
-  MobileAds.instance.initialize();
+  // Configure test devices before initializing AdMob.
+  await MobileAds.instance.updateRequestConfiguration(
+    RequestConfiguration(
+      testDeviceIds: ['ABCDEF1234567890'],
+    ),
+  );
+
+  await MobileAds.instance.initialize();
 
   runApp(const TicTacToeApp());
 }

@@ -3,7 +3,7 @@
   "run": {
     "target": "web",
     "build": {
-      "mode": "release",
+      "mode": "debug",
       "format": "apk"
     }
   }
