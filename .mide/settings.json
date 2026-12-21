@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "run": {
+    "target": "web",
+    "build": {
+      "mode": "release",
+      "format": "apk"
+    }
+  }
+}
